@@ -102,10 +102,9 @@
       </div>
     </div>
 
-    <!-- Tramo 3 · ACTO 04: Dual-Look 0.5x (Cargo Flared video <-> Denim Raver editorial) -->
-    <div data-sc-segment data-sc-w="1.15" data-sc-linger="0.30" data-sc-waypoint="Silueta 0.5x" class="kv-seg-dual" id="seg-dual">
-      <img class="sc-world__poster kv-dual-cargo" src="assets/p4.webp" alt="Silueta 0.5x en ángulo bajo con cargo negro acampanado de cierres diagonales y botas gruesas" decoding="async">
-      <video class="kv-dual-cargo" data-sc-src="assets/leg4.mp4" data-sc-src-mobile="assets/leg4-m.mp4" muted playsinline></video>
+    <!-- Tramo 3 · ACTO 04: Dual-Look (Cargo Hebillas agachada <-> Denim Raver) -->
+    <div data-sc-segment data-sc-w="1.15" data-sc-linger="0.30" data-sc-waypoint="Cargo" class="kv-seg-dual" id="seg-dual">
+      <img class="sc-world__poster kv-dual-cargo" src="assets/p4.webp" alt="Modelo agachada con pasamontañas negro acanalado, chaqueta de costuras vivas y pantalón cargo con hebillas metálicas" decoding="async">
       <div class="kv-dual-denim" id="dual-denim-layer" aria-hidden="true">
         <img src="assets/drop-denim.webp" alt="Denim Raver de corte extremo con salpicadura blanca y hebilla gótica" decoding="async">
       </div>
@@ -199,34 +198,36 @@
       </div>
     </section>
 
-    <!-- VENTANA 3 · ACTO 04: DUAL-LOOK 0.5X (Switcher vivo Cargo Flared <-> Denim Raver) -->
-    <section class="kv-stage-block kv-stage-block--dual" data-sc-copy data-sc-window="0.66 0.84 0.04 0.04" aria-label="Silueta Inferior 0.5x">
-      <div class="kv-dual-switcher" role="tablist" aria-label="Cambiar silueta inferior">
-        <button type="button" class="kv-switch-tab is-active" role="tab" aria-selected="true" data-dual-target="cargo">
-          03A · Cargo 0.5x
-        </button>
-        <button type="button" class="kv-switch-tab" role="tab" aria-selected="false" data-dual-target="denim">
-          03B · Denim Raver
-        </button>
-      </div>
-
-      <div class="kv-dual-panel" id="dual-piece-panel" data-piece-id="dual-bottom">
-        <span class="kv-index-tag" id="dual-tag">03A / PERSPECTIVA 0.5X</span>
-        <div class="kv-garment-panel__head">
-          <h2 id="dual-title">Cargo Flared</h2>
-          <span class="kv-price" id="dual-price">$260</span>
-        </div>
-        <p class="kv-garment-panel__spec" id="dual-spec">Cierres diagonales · Bota acampanada · Algodón pesado</p>
-        <div class="kv-garment-panel__controls">
-          <div class="kv-sizes" role="radiogroup" aria-label="Talla silueta inferior">
-            <button type="button" class="kv-size" data-size="28">28</button>
-            <button type="button" class="kv-size is-selected" data-size="30">30</button>
-            <button type="button" class="kv-size" data-size="32">32</button>
-            <button type="button" class="kv-size" data-size="34">34</button>
-          </div>
-          <button type="button" class="kv-btn kv-btn--primary" id="dual-add-btn" data-add-bag data-name="Cargo Flared" data-price="260" data-img="assets/drop-cargo.webp">
-            Añadir
+    <!-- VENTANA 3 · ACTO 04: DUAL-LOOK (Información arriba-izquierda de la modelo) -->
+    <section class="kv-stage-block kv-stage-block--dual" data-sc-copy data-sc-window="0.66 0.84 0.04 0.04" aria-label="Silueta Inferior Cargo y Denim">
+      <div class="kv-dual-stack" id="dual-piece-panel" data-piece-id="dual-bottom">
+        <div class="kv-dual-switcher" role="tablist" aria-label="Cambiar silueta inferior">
+          <button type="button" class="kv-switch-tab is-active" role="tab" aria-selected="true" data-dual-target="cargo">
+            03A · Cargo Hebillas
           </button>
+          <button type="button" class="kv-switch-tab" role="tab" aria-selected="false" data-dual-target="denim">
+            03B · Denim Raver
+          </button>
+        </div>
+
+        <div class="kv-dual-panel">
+          <span class="kv-index-tag" id="dual-tag">03A / SILUETA INFERIOR</span>
+          <div class="kv-garment-panel__head">
+            <h2 id="dual-title">Cargo Hebillas</h2>
+            <span class="kv-price" id="dual-price">$260</span>
+          </div>
+          <p class="kv-garment-panel__spec" id="dual-spec">Hebillas metálicas · Bota amplia · Algodón pesado</p>
+          <div class="kv-garment-panel__controls">
+            <div class="kv-sizes" role="radiogroup" aria-label="Talla silueta inferior">
+              <button type="button" class="kv-size" data-size="28">28</button>
+              <button type="button" class="kv-size is-selected" data-size="30">30</button>
+              <button type="button" class="kv-size" data-size="32">32</button>
+              <button type="button" class="kv-size" data-size="34">34</button>
+            </div>
+            <button type="button" class="kv-btn kv-btn--primary" id="dual-add-btn" data-add-bag data-name="Cargo Hebillas" data-price="260" data-img="assets/drop-cargo.webp">
+              Añadir
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -359,12 +360,12 @@
       </article>
 
       <article class="kv-cat-card" data-piece-id="cat-cargo">
-        <div class="kv-cat-card__img"><img src="assets/drop-cargo.webp" alt="Cargo Flared Cierres" loading="lazy"></div>
-        <div class="kv-cat-card__head"><h3>Cargo Flared</h3><span>$260</span></div>
-        <p>Cierres diagonales · Bota acampanada</p>
+        <div class="kv-cat-card__img"><img src="assets/drop-cargo.webp" alt="Cargo Hebillas" loading="lazy"></div>
+        <div class="kv-cat-card__head"><h3>Cargo Hebillas</h3><span>$260</span></div>
+        <p>Hebillas metálicas · Bota amplia</p>
         <div class="kv-cat-card__actions">
           <div class="kv-sizes"><button type="button" class="kv-size" data-size="28">28</button><button type="button" class="kv-size is-selected" data-size="30">30</button><button type="button" class="kv-size" data-size="32">32</button><button type="button" class="kv-size" data-size="34">34</button></div>
-          <button type="button" class="kv-btn kv-btn--primary kv-btn--sm" data-add-bag data-name="Cargo Flared" data-price="260" data-img="assets/drop-cargo.webp">Añadir</button>
+          <button type="button" class="kv-btn kv-btn--primary kv-btn--sm" data-add-bag data-name="Cargo Hebillas" data-price="260" data-img="assets/drop-cargo.webp">Añadir</button>
         </div>
       </article>
 

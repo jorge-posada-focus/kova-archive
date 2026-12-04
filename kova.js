@@ -80,6 +80,12 @@
       obsSeg.style.setProperty('--kv-obs-p', tObs.toFixed(3));
     }
 
+    // Acto 04 Dual-Look (0.62 -> 0.88): drift suave en la foto agachada
+    if (segDual) {
+      var tDual = Math.min(Math.max((pGlobal - 0.62) / 0.26, 0), 1);
+      segDual.style.setProperty('--kv-dual-p', tDual.toFixed(3));
+    }
+
     // Acto 05 Finale (0.82 -> 1.0): zoom lento de salida en la foto nocturna
     var tFin = Math.min(Math.max((pGlobal - 0.82) / 0.18, 0), 1);
     document.documentElement.style.setProperty('--kv-fin-p', tFin.toFixed(3));
@@ -136,13 +142,13 @@
     });
   });
 
-  // 4. Dual-Look Switcher en Acto 04 (Cargo Flared 0.5x <-> Denim Raver)
+  // 4. Dual-Look Switcher en Acto 04 (Cargo Hebillas <-> Denim Raver)
   var dualData = {
     cargo: {
-      tag: '03A / PERSPECTIVA 0.5X',
-      title: 'Cargo Flared',
+      tag: '03A / SILUETA INFERIOR',
+      title: 'Cargo Hebillas',
       price: 260,
-      spec: 'Cierres diagonales · Bota acampanada · Algodón pesado',
+      spec: 'Hebillas metálicas · Bota amplia · Algodón pesado',
       img: 'assets/drop-cargo.webp'
     },
     denim: {
