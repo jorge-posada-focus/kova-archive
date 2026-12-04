@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KOVA® · Edición 01</title>
+  <meta name="description" content="KOVA® Edición 01. Archivo de siluetas oscuras en tirada cerrada.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23050505'/><rect x='23' y='23' width='5' height='5' fill='%23E10600'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="scrollcraft.css">
+  <link rel="stylesheet" href="kova.css">
+</head>
+<body class="is-entering">
+
+<!-- ==========================================================================
+     RITUAL DE ENTRADA · Cortina arquitectónica oscura (sin rebote)
+     ========================================================================== -->
+<div class="kv-intro" id="kv-intro" aria-hidden="true">
+  <div class="kv-intro__shutter kv-intro__shutter--top"></div>
+  <div class="kv-intro__shutter kv-intro__shutter--bottom"></div>
+  <div class="kv-intro__line"></div>
+  <div class="kv-intro__core">
+    <div class="kv-intro__mark">KOVA<sup>®</sup></div>
+    <div class="kv-intro__meta">
+      <span class="kv-intro__dot"></span>
+      <span>ARCHIVO OSCURO · ED. 01</span>
+      <span class="kv-intro__counter" id="kv-intro-counter">00</span>
+    </div>
+  </div>
+</div>
+
+<span data-sc-progress aria-hidden="true"></span>
+<div class="sc-grain" aria-hidden="true"></div>
+
+<!-- Visor RAW 0.5x -->
+<div class="raw-hud" aria-hidden="true">
+  <span class="raw-hud__corner raw-hud__corner--tl"></span>
+  <span class="raw-hud__corner raw-hud__corner--tr"></span>
+  <span class="raw-hud__corner raw-hud__corner--bl"></span>
+  <span class="raw-hud__corner raw-hud__corner--br"></span>
+  <span class="raw-hud__tag">RAW 0.5X · 35MM FLASH</span>
+</div>
+
+<!-- Barra superior mínima y táctil -->
+<header class="kv-nav" id="site-nav">
+  <a class="kv-brand" href="#top" data-jump-leg="0" aria-label="KOVA Inicio">KOVA<span>®</span></a>
+
+  <div class="kv-nav__center">
+    <button type="button" class="kv-raw-btn" id="raw-toggle" aria-pressed="false">
+      <span class="kv-raw-btn__dot" aria-hidden="true"></span>
+      <span>RAW 0.5x</span>
+    </button>
+  </div>
+
+  <div class="kv-nav__right">
+    <button type="button" class="kv-nav-btn" id="catalog-open" aria-haspopup="dialog" aria-controls="catalog-drawer">
+      Archivo (4)
+    </button>
+    <button type="button" class="kv-nav-btn kv-nav-btn--bag" id="bag-open" aria-haspopup="dialog" aria-controls="bag-drawer">
+      Bolsa (<span id="bag-count">0</span>)
+    </button>
+  </div>
+</header>
+
+<!-- ==========================================================================
+     UN SOLO MUNDO CONTINUO (worldflight · 5 actos visualmente distintos)
+     ========================================================================== -->
+<main id="top" data-sc-mode="worldflight" data-sc-seam="0.18" data-sc-lerp="0.12">
+
+  <div data-sc-world>
+    <!-- Tramo 0 · HERO V1 (KO / VA ocluido detrás de la capucha + push-in video) -->
+    <div data-sc-segment data-sc-w="1.15" data-sc-linger="0.28" data-sc-waypoint="Edición 01">
+      <img class="sc-world__poster kv-hero-media" src="assets/p1.webp" alt="Figura con capucha oscura distressed y anillos de plata cubriendo la boca" decoding="sync" fetchpriority="high">
+      <video class="kv-hero-media" data-sc-src="assets/leg1.mp4" data-sc-src-mobile="assets/leg1-m.mp4" muted playsinline preload="auto"></video>
+      <div class="kv-hero-split-layer" id="hero-split-layer" aria-hidden="true">
+        <div class="kv-hero-mega">
+          <span class="kv-mega-ko">KO</span>
+          <span class="kv-mega-va">VA</span>
+        </div>
+        <img class="kv-hero-cutout" src="assets/hero-cutout.webp" alt="" decoding="sync">
+      </div>
+    </div>
+
+    <!-- Tramo 1 · ACTO 02: Hoodie Distressed (desplazado a la derecha para editorial izquierda) -->
+    <div data-sc-segment data-sc-w="1.15" data-sc-linger="0.32" data-sc-waypoint="Hoodie" class="kv-seg-hoodie">
+      <img class="sc-world__poster" src="assets/p2.webp" alt="Hoodie distressed lavado ácido con gráfica gótica y hebilla de cruz" decoding="async">
+      <video data-sc-src="assets/leg2.mp4" data-sc-src-mobile="assets/leg2-m.mp4" muted playsinline></video>
+    </div>
+
+    <!-- Tramo 2 · ACTO 03 (EL PICO): Chaqueta Obsidiana — Cuero encerado + tipografía 3D ocluida -->
+    <div data-sc-segment data-sc-w="1.25" data-sc-linger="0.34" data-sc-waypoint="Obsidiana" class="kv-seg-obsidiana" id="seg-obsidiana">
+      <img class="sc-world__poster kv-obs-bg" src="assets/obsidiana.webp" alt="Chaqueta Obsidiana en cuero negro encerado con hombros estructurados y cierres de plata oxidada" decoding="async">
+      <div class="kv-obs-layer" id="obs-split-layer" aria-hidden="true">
+        <div class="kv-obs-sheen"></div>
+        <div class="kv-obs-mega">
+          <span class="kv-obs-word kv-obs-word--left">OBSI</span>
+          <span class="kv-obs-word kv-obs-word--right">DIANA</span>
+        </div>
+        <img class="kv-obs-cutout" src="assets/obsidiana-cutout.webp" alt="" decoding="async">
+      </div>
+    </div>
+
+    <!-- Tramo 3 · ACTO 04: Dual-Look 0.5x (Cargo Flared video <-> Denim Raver editorial) -->
+    <div data-sc-segment data-sc-w="1.15" data-sc-linger="0.30" data-sc-waypoint="Silueta 0.5x" class="kv-seg-dual" id="seg-dual">
+      <img class="sc-world__poster kv-dual-cargo" src="assets/p4.webp" alt="Silueta 0.5x en ángulo bajo con cargo negro acampanado de cierres diagonales y botas gruesas" decoding="async">
+      <video class="kv-dual-cargo" data-sc-src="assets/leg4.mp4" data-sc-src-mobile="assets/leg4-m.mp4" muted playsinline></video>
+      <div class="kv-dual-denim" id="dual-denim-layer" aria-hidden="true">
+        <img src="assets/drop-denim.webp" alt="Denim Raver de corte extremo con salpicadura blanca y hebilla gótica" decoding="async">
+      </div>
+    </div>
+
+    <!-- Tramo 4 · ACTO 05: Cierre editorial nocturno 0.5x -->
+    <div data-sc-segment data-sc-w="0.85" data-sc-linger="0.18" data-sc-waypoint="Acceso" class="kv-seg-finale">
+      <img class="sc-world__poster kv-finale-poster" src="assets/escena-crew.webp" alt="Tres siluetas oscuras en blanco y negro de noche en plano 0.5x" decoding="async">
+    </div>
+  </div>
+
+  <!-- Capa fija de copy y controles por ventana -->
+  <div data-sc-world-copy>
+    <div class="sc-world__scrim kv-world-scrim" aria-hidden="true"></div>
+
+    <!-- VENTANA 0 · HERO V1 (Sin caja pesada: barra editorial abierta) -->
+    <section class="kv-stage-block kv-stage-block--hero" data-sc-copy data-sc-window="hero" aria-label="KOVA Edición 01">
+      <h1 class="kv-sr-only">KOVA® Edición 01</h1>
+      <div class="kv-hero-bar">
+        <div class="kv-hero-bar__left">
+          <span class="kv-micro-tag"><span class="kv-stitch-dot" aria-hidden="true"></span>EDICIÓN 01 · TIRADA CERRADA</span>
+          <p class="kv-hero-sub">Archivo de siluetas oscuras y herrajes en plata oxidada.</p>
+        </div>
+        <div class="kv-hero-bar__right">
+          <button type="button" class="kv-btn kv-btn--primary" data-jump-leg="1">Explorar prendas</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTANA 1 · ACTO 02: HOODIE DISTRESSED (Ancla IZQUIERDA abierta + Macro 925 interactivo) -->
+    <section class="kv-stage-block kv-stage-block--hoodie" data-sc-copy data-sc-window="0.21 0.40 0.04 0.04" aria-label="Hoodie Distressed">
+      <div class="kv-editorial-left" data-piece-id="hoodie-gotico">
+        <span class="kv-index-tag">01 / SILUETA SUPERIOR</span>
+        <div class="kv-editorial-head">
+          <h2 class="kv-display-piece">Hoodie<br>Distressed</h2>
+          <span class="kv-price-lg">$185</span>
+        </div>
+        <p class="kv-editorial-spec">Algodón 480g lavado ácido · Gráfica gótica · Caída amplia</p>
+
+        <button type="button" class="kv-macro-card" id="open-macro" aria-haspopup="dialog" aria-controls="macro-modal">
+          <span class="kv-macro-card__thumb">
+            <img src="assets/macro-silver.webp" alt="Detalle macro de cruz en plata 925 sobre algodón desgastado" loading="lazy">
+          </span>
+          <span class="kv-macro-card__info">
+            <strong>Inspección 925</strong>
+            <span>Tejido desgastado + herraje oxidado ↗</span>
+          </span>
+        </button>
+
+        <div class="kv-editorial-controls">
+          <div class="kv-sizes" role="radiogroup" aria-label="Talla Hoodie Distressed">
+            <button type="button" class="kv-size" data-size="S">S</button>
+            <button type="button" class="kv-size is-selected" data-size="M">M</button>
+            <button type="button" class="kv-size" data-size="L">L</button>
+            <button type="button" class="kv-size" data-size="XL">XL</button>
+          </div>
+          <button type="button" class="kv-btn kv-btn--primary" data-add-bag data-name="Hoodie Distressed" data-price="185" data-img="assets/drop-hoodie.webp">
+            Añadir
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTANA 2 · ACTO 03 (EL PICO): CHAQUETA OBSIDIANA (Split Superior-Izq + Barra Inferior-Der) -->
+    <section class="kv-stage-block kv-stage-block--obsidiana" data-sc-copy data-sc-window="0.43 0.63 0.04 0.04" aria-label="Chaqueta Obsidiana">
+      <div class="kv-obs-top-meta">
+        <span class="kv-micro-tag"><span class="kv-stitch-dot" aria-hidden="true"></span>02 / PIEZA CENTRAL</span>
+        <ul class="kv-spec-list">
+          <li>Cuero vacuno encerado a mano</li>
+          <li>Hombro arquitectónico · Corte cropped</li>
+          <li>Cierres diagonales en plata oxidada</li>
+        </ul>
+      </div>
+
+      <div class="kv-obs-bar" data-piece-id="chaqueta-obsidiana">
+        <div class="kv-obs-bar__title">
+          <h2>Chaqueta Obsidiana</h2>
+          <span class="kv-price">$340</span>
+        </div>
+        <div class="kv-obs-bar__actions">
+          <div class="kv-sizes" role="radiogroup" aria-label="Talla Chaqueta Obsidiana">
+            <button type="button" class="kv-size" data-size="S">S</button>
+            <button type="button" class="kv-size is-selected" data-size="M">M</button>
+            <button type="button" class="kv-size" data-size="L">L</button>
+            <button type="button" class="kv-size" data-size="XL">XL</button>
+          </div>
+          <button type="button" class="kv-btn kv-btn--primary" data-add-bag data-name="Chaqueta Obsidiana" data-price="340" data-img="assets/drop-obsidiana.webp">
+            Añadir
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTANA 3 · ACTO 04: DUAL-LOOK 0.5X (Switcher vivo Cargo Flared <-> Denim Raver) -->
+    <section class="kv-stage-block kv-stage-block--dual" data-sc-copy data-sc-window="0.66 0.84 0.04 0.04" aria-label="Silueta Inferior 0.5x">
+      <div class="kv-dual-switcher" role="tablist" aria-label="Cambiar silueta inferior">
+        <button type="button" class="kv-switch-tab is-active" role="tab" aria-selected="true" data-dual-target="cargo">
+          03A · Cargo 0.5x
+        </button>
+        <button type="button" class="kv-switch-tab" role="tab" aria-selected="false" data-dual-target="denim">
+          03B · Denim Raver
+        </button>
+      </div>
+
+      <div class="kv-dual-panel" id="dual-piece-panel" data-piece-id="dual-bottom">
+        <span class="kv-index-tag" id="dual-tag">03A / PERSPECTIVA 0.5X</span>
+        <div class="kv-garment-panel__head">
+          <h2 id="dual-title">Cargo Flared</h2>
+          <span class="kv-price" id="dual-price">$260</span>
+        </div>
+        <p class="kv-garment-panel__spec" id="dual-spec">Cierres diagonales · Bota acampanada · Algodón pesado</p>
+        <div class="kv-garment-panel__controls">
+          <div class="kv-sizes" role="radiogroup" aria-label="Talla silueta inferior">
+            <button type="button" class="kv-size" data-size="28">28</button>
+            <button type="button" class="kv-size is-selected" data-size="30">30</button>
+            <button type="button" class="kv-size" data-size="32">32</button>
+            <button type="button" class="kv-size" data-size="34">34</button>
+          </div>
+          <button type="button" class="kv-btn kv-btn--primary" id="dual-add-btn" data-add-bag data-name="Cargo Flared" data-price="260" data-img="assets/drop-cargo.webp">
+            Añadir
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENTANA 4 · ACTO 05: FINALE ASIMÉTRICO (Índice visual + Acceso privado) -->
+    <section class="kv-stage-block kv-stage-block--finale" data-sc-copy data-sc-window="0.86 1 0.06 0" aria-label="Acceso privado Edición 01">
+      <div class="kv-finale-grid">
+        <div class="kv-finale-left">
+          <span class="kv-micro-tag"><span class="kv-stitch-dot" aria-hidden="true"></span>ARCHIVO 01 · COMPLETO</span>
+          <h2 class="kv-finale-title">Edición 01.</h2>
+          <p class="kv-finale-sub">Cuatro siluetas en tirada cerrada. Sin reposición.</p>
+
+          <div class="kv-finale-thumbs" aria-label="Piezas de Edición 01">
+            <button type="button" class="kv-thumb-btn" data-jump-leg="1" aria-label="Ir a Hoodie Distressed">
+              <img src="assets/drop-hoodie.webp" alt="Hoodie Distressed" loading="lazy">
+              <span>01</span>
+            </button>
+            <button type="button" class="kv-thumb-btn" data-jump-leg="2" aria-label="Ir a Chaqueta Obsidiana">
+              <img src="assets/drop-obsidiana.webp" alt="Chaqueta Obsidiana" loading="lazy">
+              <span>02</span>
+            </button>
+            <button type="button" class="kv-thumb-btn" data-jump-leg="3" aria-label="Ir a Cargo Flared">
+              <img src="assets/drop-cargo.webp" alt="Cargo Flared" loading="lazy">
+              <span>03</span>
+            </button>
+            <button type="button" class="kv-thumb-btn" data-open-catalog aria-label="Ver Denim Raver en Archivo">
+              <img src="assets/drop-denim.webp" alt="Denim Raver" loading="lazy">
+              <span>04</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="kv-finale-card">
+          <form class="kv-form" id="drop-form" novalidate>
+            <label for="drop-email" class="kv-form__label">Acceso anticipado por correo</label>
+            <div class="kv-form__row">
+              <input id="drop-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+              <button type="submit" class="kv-btn kv-btn--primary">Solicitar</button>
+            </div>
+            <p class="kv-form__msg" id="drop-form-msg" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="kv-finale-foot">
+            <span>KOVA® · ED. 01</span>
+            <button type="button" class="kv-inline-link" data-open-catalog>Ver archivo →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Único elemento en flujo documental: pista de scroll del worldflight -->
+  <div data-sc-spacer aria-hidden="true"></div>
+</main>
+
+<!-- Dock inferior táctil sincronizado a sc:waypoint -->
+<nav class="kv-dock" aria-label="Recorrido de prendas">
+  <button type="button" class="kv-dock__item" data-leg="0" data-jump-leg="0" aria-current="true">
+    <span class="kv-dock__num">01</span>
+    <span class="kv-dock__label">Inicio</span>
+  </button>
+  <button type="button" class="kv-dock__item" data-leg="1" data-jump-leg="1" aria-current="false">
+    <span class="kv-dock__num">02</span>
+    <span class="kv-dock__label">Hoodie</span>
+  </button>
+  <button type="button" class="kv-dock__item kv-dock__item--peak" data-leg="2" data-jump-leg="2" aria-current="false">
+    <span class="kv-dock__num">03</span>
+    <span class="kv-dock__label">Obsidiana</span>
+  </button>
+  <button type="button" class="kv-dock__item" data-leg="3" data-jump-leg="3" aria-current="false">
+    <span class="kv-dock__num">04</span>
+    <span class="kv-dock__label">0.5x</span>
+  </button>
+  <button type="button" class="kv-dock__item" data-leg="4" data-jump-leg="4" aria-current="false">
+    <span class="kv-dock__num">05</span>
+    <span class="kv-dock__label">Acceso</span>
+  </button>
+</nav>
+
+<!-- Modal de Inspección Macro 925 -->
+<aside class="kv-modal" id="macro-modal" role="dialog" aria-modal="true" aria-labelledby="macro-title" hidden>
+  <div class="kv-modal__backdrop" data-close-macro></div>
+  <div class="kv-modal__box">
+    <div class="kv-modal__head">
+      <div>
+        <span class="kv-micro-tag"><span class="kv-stitch-dot" aria-hidden="true"></span>MATERIALIDAD · 925</span>
+        <h2 id="macro-title">Herraje en plata oxidada y algodón 480g</h2>
+      </div>
+      <button type="button" class="kv-drawer__close" data-close-macro>Cerrar</button>
+    </div>
+    <div class="kv-modal__media">
+      <img src="assets/macro-silver.webp" alt="Macro de hebilla gótica en plata 925 oxidada sobre algodón lavado ácido">
+    </div>
+    <div class="kv-modal__specs">
+      <div><span>TEJIDO</span><strong>Algodón pesado 480 GSM</strong></div>
+      <div><span>PROCESO</span><strong>Lavado ácido + costura vista</strong></div>
+      <div><span>METAL</span><strong>Plata 925 acabado envejecido</strong></div>
+    </div>
+  </div>
+</aside>
+
+<!-- Panel lateral del Archivo Completo (4 piezas 100% monocromáticas) -->
+<aside class="kv-drawer" id="catalog-drawer" role="dialog" aria-modal="true" aria-labelledby="catalog-title" hidden>
+  <div class="kv-drawer__backdrop" data-close-catalog></div>
+  <div class="kv-drawer__panel kv-drawer__panel--wide">
+    <div class="kv-drawer__head">
+      <h2 id="catalog-title">Archivo · Edición 01</h2>
+      <button type="button" class="kv-drawer__close" data-close-catalog>Cerrar</button>
+    </div>
+
+    <div class="kv-catalog-grid">
+      <article class="kv-cat-card" data-piece-id="cat-hoodie">
+        <div class="kv-cat-card__img"><img src="assets/drop-hoodie.webp" alt="Hoodie Distressed" loading="lazy"></div>
+        <div class="kv-cat-card__head"><h3>Hoodie Distressed</h3><span>$185</span></div>
+        <p>Algodón 480g · Lavado ácido</p>
+        <div class="kv-cat-card__actions">
+          <div class="kv-sizes"><button type="button" class="kv-size" data-size="S">S</button><button type="button" class="kv-size is-selected" data-size="M">M</button><button type="button" class="kv-size" data-size="L">L</button><button type="button" class="kv-size" data-size="XL">XL</button></div>
+          <button type="button" class="kv-btn kv-btn--primary kv-btn--sm" data-add-bag data-name="Hoodie Distressed" data-price="185" data-img="assets/drop-hoodie.webp">Añadir</button>
+        </div>
+      </article>
+
+      <article class="kv-cat-card kv-cat-card--peak" data-piece-id="cat-obsidiana">
+        <div class="kv-cat-card__img"><span class="kv-peak-tag">CENTRAL</span><img src="assets/drop-obsidiana.webp" alt="Chaqueta Obsidiana" loading="lazy"></div>
+        <div class="kv-cat-card__head"><h3>Chaqueta Obsidiana</h3><span>$340</span></div>
+        <p>Cuero encerado · Cierres plata 925</p>
+        <div class="kv-cat-card__actions">
+          <div class="kv-sizes"><button type="button" class="kv-size" data-size="S">S</button><button type="button" class="kv-size is-selected" data-size="M">M</button><button type="button" class="kv-size" data-size="L">L</button><button type="button" class="kv-size" data-size="XL">XL</button></div>
+          <button type="button" class="kv-btn kv-btn--primary kv-btn--sm" data-add-bag data-name="Chaqueta Obsidiana" data-price="340" data-img="assets/drop-obsidiana.webp">Añadir</button>
+        </div>
+      </article>
+
+      <article class="kv-cat-card" data-piece-id="cat-cargo">
+        <div class="kv-cat-card__img"><img src="assets/drop-cargo.webp" alt="Cargo Flared Cierres" loading="lazy"></div>
+        <div class="kv-cat-card__head"><h3>Cargo Flared</h3><span>$260</span></div>
+        <p>Cierres diagonales · Bota acampanada</p>
+        <div class="kv-cat-card__actions">
+          <div class="kv-sizes"><button type="button" class="kv-size" data-size="28">28</button><button type="button" class="kv-size is-selected" data-size="30">30</button><button type="button" class="kv-size" data-size="32">32</button><button type="button" class="kv-size" data-size="34">34</button></div>
+          <button type="button" class="kv-btn kv-btn--primary kv-btn--sm" data-add-bag data-name="Cargo Flared" data-price="260" data-img="assets/drop-cargo.webp">Añadir</button>
+        </div>
+      </article>
+
+      <article class="kv-cat-card" data-piece-id="cat-denim">
+        <div class="kv-cat-card__img"><img src="assets/drop-denim.webp" alt="Denim Raver Destruido" loading="lazy"></div>
+        <div class="kv-cat-card__head"><h3>Denim Raver</h3><span>$240</span></div>
+        <p>Corte extremo · Salpicadura blanca</p>
+        <div class="kv-cat-card__actions">
+          <div class="kv-sizes"><button type="button" class="kv-size" data-size="28">28</button><button type="button" class="kv-size is-selected" data-size="30">30</button><button type="button" class="kv-size" data-size="32">32</button><button type="button" class="kv-size" data-size="34">34</button></div>
+          <button type="button" class="kv-btn kv-btn--primary kv-btn--sm" data-add-bag data-name="Denim Raver" data-price="240" data-img="assets/drop-denim.webp">Añadir</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</aside>
+
+<!-- Panel lateral de Bolsa -->
+<aside class="kv-drawer" id="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="bag-title" hidden>
+  <div class="kv-drawer__backdrop" data-close-bag></div>
+  <div class="kv-drawer__panel">
+    <div class="kv-drawer__head">
+      <h2 id="bag-title">Bolsa (<span id="drawer-count">0</span>)</h2>
+      <button type="button" class="kv-drawer__close" data-close-bag>Cerrar</button>
+    </div>
+
+    <div class="kv-drawer__body" id="bag-items">
+      <div class="kv-drawer__empty">
+        <p>Tu bolsa está vacía.</p>
+        <span>Selecciona una talla en cualquier prenda para reservarla.</span>
+      </div>
+    </div>
+
+    <div class="kv-drawer__foot">
+      <div class="kv-drawer__total">
+        <span>Total</span>
+        <strong id="bag-total">$0 USD</strong>
+      </div>
+      <button type="button" class="kv-btn kv-btn--primary kv-drawer__checkout" id="bag-checkout" disabled>
+        Confirmar selección
+      </button>
+      <p class="kv-drawer__note" id="bag-checkout-msg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</aside>
+
+<script src="scrollcraft.js"></script>
+<script src="kova.js"></script>
+</body>
+</html>
