@@ -1464,13 +1464,24 @@ body.is-raw [data-sc-segment] :is(video, img) {
   .kv-macro-card__thumb { width: 60px; height: 46px; }
   .kv-editorial-controls { justify-content: space-between; }
 
-  /* Acto 03 Obsidiana en móvil */
+  /* Acto 03 Obsidiana en móvil: palabra unificada limpia sobre el bajo de la chaqueta */
   .kv-obs-mega {
-    align-items: flex-start;
-    justify-content: space-between;
-    padding-inline: 0.75rem;
-    padding-top: 84px;
-    font-size: clamp(2.1rem, 9.6vw, 3.1rem);
+    z-index: 4;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 0;
+    padding-inline: var(--kv-gutter);
+    padding-top: 0;
+    padding-bottom: 13.8rem;
+    font-size: clamp(2.85rem, 13.6vw, 4rem);
+    letter-spacing: -0.045em;
+  }
+  .kv-obs-word--left,
+  .kv-obs-word--right {
+    color: rgba(242, 242, 244, 0.95);
+    -webkit-text-stroke: 0;
+    transform: none;
+    text-shadow: 0 8px 28px rgba(5, 5, 5, 0.85);
   }
   .kv-obs-top-meta { display: none; }
   .kv-obs-bar {
